@@ -1,0 +1,11 @@
+pyproject.toml
+src/heic_converter/__init__.py
+src/heic_converter/converter.py
+src/heic_converter/gui.py
+src/heic_converter.egg-info/PKG-INFO
+src/heic_converter.egg-info/SOURCES.txt
+src/heic_converter.egg-info/dependency_links.txt
+src/heic_converter.egg-info/entry_points.txt
+src/heic_converter.egg-info/requires.txt
+src/heic_converter.egg-info/top_level.txt
+tests/test_converter.py

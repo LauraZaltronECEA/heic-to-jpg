@@ -1,0 +1,16 @@
+[project]
+name = "heic-converter"
+version = "1.0.0"
+description = "Convert HEIC images to JPEG"
+requires-python = ">=3.10"
+dependencies = [
+    "pillow>=12.0.0",
+    "pillow_heif>=1.0.0",
+    "tkinterdnd2>=0.5.0",
+]
+
+[project.scripts]
+heic-converter = "heic_converter.gui:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]

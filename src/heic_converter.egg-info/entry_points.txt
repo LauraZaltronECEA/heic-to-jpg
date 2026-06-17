@@ -1,0 +1,2 @@
+[console_scripts]
+heic-converter = heic_converter.gui:run
